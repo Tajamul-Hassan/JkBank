@@ -1,0 +1,322 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J&K Bank Exam Edge — Speed-Math & Calculation Booster</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            navy: {
+              950: '#060D1F',
+              900: '#0B1736',
+              800: '#13244F',
+              700: '#1D3570',
+              50:  '#F0F4FC'
+            },
+            gold: {
+              600: '#B45309',
+              500: '#D97706',
+              400: '#F59E0B',
+              300: '#FBBF24',
+              100: '#FEF3C7',
+              50:  '#FFFBEB'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes popSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .anim-in { animation: popSlide 0.18s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-amber-400 selection:text-navy-950 pb-20">
+
+  <!-- ======================================================================= -->
+  <!-- TOP BRAND HEADER & NAVIGATION                                           -->
+  <!-- ======================================================================= -->
+  <header class="sticky top-0 z-40 bg-navy-900 text-white border-b border-navy-700 shadow-lg">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <div class="flex items-center gap-3">
+        <!-- Custom Gold & Navy Emblem SVG -->
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-navy-950 shadow-md shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11m16-11v11M8 14v3m4-3v3m4-3v3"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-[10px] font-mono font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40">
+              J&amp;K Bank PO &amp; Associate 2026
+            </span>
+            <span class="hidden sm:inline text-[10px] font-mono text-slate-300">
+              IBPS 20-Min Quant Edge (35 Qs / 20 Mins)
+            </span>
+          </div>
+          <h1 class="text-sm sm:text-lg font-black tracking-tight text-white mt-0.5">
+            J&amp;K Bank Exam Edge <span class="text-amber-400">— Speed-Math Booster</span>
+          </h1>
+        </div>
+      </div>
+
+      <!-- Personal Best Badge -->
+      <div class="flex items-center gap-2 bg-navy-950/80 border border-navy-700 px-3 py-1.5 rounded-xl font-mono text-xs">
+        <span class="text-slate-400">Best Streak:</span>
+        <strong id="headerBestStreak" class="text-amber-400">0 🔥</strong>
+      </div>
+    </div>
+
+    <!-- 3 Primary App Tabs -->
+    <nav class="bg-navy-950 border-t border-navy-800 px-4">
+      <div class="max-w-5xl mx-auto flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2">
+        <button type="button" onclick="switchTab('sprint')" id="nav-sprint" class="nav-tab px-4 py-2 rounded-xl text-xs font-extrabold whitespace-nowrap transition bg-amber-400 text-navy-950 shadow-sm">
+          ⚡ 1. Timed Sprint Arena
+        </button>
+        <button type="button" onclick="switchTab('sheets')" id="nav-sheets" class="nav-tab px-4 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition text-slate-300 hover:bg-navy-800">
+          📋 2. Shortcut Cheat-Sheets
+        </button>
+        <button type="button" onclick="switchTab('daily')" id="nav-daily" class="nav-tab px-4 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition text-slate-300 hover:bg-navy-800">
+          🏆 3. Daily Telegram Challenge
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================================= -->
+  <!-- MAIN WORKSPACE                                                          -->
+  <!-- ======================================================================= -->
+  <main class="max-w-5xl mx-auto px-4 pt-5">
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: INTERACTIVE TIMED CALCULATION SPRINT ARENA                     -->
+    <!-- ===================================================================== -->
+    <section id="view-sprint" class="space-y-4 anim-in">
+      <!-- Top Control Card -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-3.5">
+          <div>
+            <span class="text-[11px] font-mono font-extrabold uppercase text-navy-700">Beat the 34-Seconds/Q Prelims Clock</span>
+            <h2 class="text-base sm:text-lg font-black text-navy-900">Timed Prelims Calculation Sprint</h2>
+          </div>
+
+          <!-- Timer Selector + Live Telemetry -->
+          <div class="flex flex-wrap items-center gap-2 font-mono">
+            <select id="sprintDurationSelect" onchange="resetSprint()" class="px-3 py-2 rounded-xl bg-navy-50 border border-slate-200 text-navy-900 text-xs font-extrabold focus:outline-none focus:border-navy-700">
+              <option value="60">⏱ 60-Second Blitz</option>
+              <option value="180">⏱ 3-Minute Prelims Set</option>
+              <option value="0">♾️ Untimed Practice</option>
+            </select>
+
+            <div class="px-3 py-2 rounded-xl bg-navy-900 text-amber-400 text-xs font-black" id="sprintClockDisplay">
+              60.0s
+            </div>
+
+            <button type="button" onclick="resetSprint()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+              ↻ Restart
+            </button>
+          </div>
+        </div>
+
+        <!-- 6 Prelims Categories -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
+          <button type="button" onclick="setSprintCategory('MIXED')" id="scat-MIXED" class="scat-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-navy-900 text-white whitespace-nowrap">
+            🎯 Mixed Prelims Sprint
+          </button>
+          <button type="button" onclick="setSprintCategory('FRAC_PCT')" id="scat-FRAC_PCT" class="scat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">
+            % Fraction ↔ Percent
+          </button>
+          <button type="button" onclick="setSprintCategory('MULT_HACK')" id="scat-MULT_HACK" class="scat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">
+            ✖️ ×5/25/125 &amp; Base-100
+          </button>
+          <button type="button" onclick="setSprintCategory('QUAD_BLITZ')" id="scat-QUAD_BLITZ" class="scat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">
+            ⚖️ Quadratic Sign &amp; CND Blitz
+          </button>
+          <button type="button" onclick="setSprintCategory('SQ_CUBE')" id="scat-SQ_CUBE" class="scat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">
+            ²³ Squares (11–30) &amp; Cubes (1–15)
+          </button>
+          <button type="button" onclick="setSprintCategory('BODMAS')" id="scat-BODMAS" class="scat-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">
+            🧮 Approximation &amp; BODMAS
+          </button>
+        </div>
+
+        <!-- 4 Live KPI Strip -->
+        <div class="grid grid-cols-4 gap-2 text-center font-mono">
+          <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-[10px] text-slate-500 uppercase">Score</div>
+            <div class="text-sm sm:text-base font-black text-navy-900" id="kpiSprintScore">0 / 0</div>
+          </div>
+          <div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200">
+            <div class="text-[10px] text-amber-700 uppercase">Streak</div>
+            <div class="text-sm sm:text-base font-black text-amber-600" id="kpiSprintStreak">0 🔥</div>
+          </div>
+          <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
+            <div class="text-[10px] text-emerald-700 uppercase">Accuracy</div>
+            <div class="text-sm sm:text-base font-black text-emerald-600" id="kpiSprintAcc">100%</div>
+          </div>
+          <div class="p-2.5 rounded-xl bg-navy-50 border border-navy-200">
+            <div class="text-[10px] text-navy-700 uppercase">Avg Speed</div>
+            <div class="text-sm sm:text-base font-black text-navy-900" id="kpiSprintAvg">0.0s/Q</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Sprint Question Card -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-5">
+        <div class="flex items-center justify-between">
+          <span id="sprintTopicPill" class="px-2.5 py-1 rounded-lg bg-navy-900 text-amber-400 font-mono text-xs font-extrabold">
+            Mixed Prelims Sprint
+          </span>
+          <span id="sprintQElapsed" class="font-mono text-xs font-bold text-slate-500">
+            Q Time: 0.0s
+          </span>
+        </div>
+
+        <!-- Question Display Box -->
+        <div class="p-6 sm:p-8 rounded-2xl bg-navy-900 text-white border border-navy-700 text-center space-y-2 shadow-inner">
+          <div id="sprintHintLine" class="text-[11px] font-mono uppercase tracking-wider text-amber-300">
+            Solve mentally &amp; press Enter
+          </div>
+          <div id="sprintQuestionDisplay" class="text-2xl sm:text-4xl font-mono font-black tracking-tight whitespace-pre-wrap">
+            37.5% of 640 = ?
+          </div>
+        </div>
+
+        <!-- Input Area (Switches between Text Input and 5-Option Quadratic Buttons) -->
+        <div id="sprintTextInputWrap" class="flex flex-col sm:flex-row gap-2.5">
+          <input id="sprintAnswerInput" type="text" inputmode="decimal" autocomplete="off" placeholder="Type numeric answer & press Enter..."
+            onkeydown="if(event.key==='Enter'){ event.preventDefault(); handleSprintSubmit(); }"
+            class="flex-1 px-4 py-3.5 rounded-xl bg-slate-50 border-2 border-slate-300 font-mono text-lg font-black text-navy-950 text-center sm:text-left focus:outline-none focus:border-navy-800" />
+          <button type="button" id="sprintSubmitBtn" onclick="handleSprintSubmit()"
+            class="px-6 py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-navy-950 font-black text-sm shadow-sm transition shrink-0">
+            Submit (Enter)
+          </button>
+        </div>
+
+        <!-- Quadratic 5-Button Choice Wrap (Shown automatically for Quadratic Sign Blitz) -->
+        <div id="sprintQuadButtonsWrap" class="hidden grid grid-cols-2 sm:grid-cols-5 gap-2">
+          <button type="button" onclick="submitSprintChoice('x > y')" class="p-3 rounded-xl border-2 border-slate-200 hover:border-navy-800 bg-slate-50 font-mono text-xs sm:text-sm font-black text-navy-900">x &gt; y</button>
+          <button type="button" onclick="submitSprintChoice('x < y')" class="p-3 rounded-xl border-2 border-slate-200 hover:border-navy-800 bg-slate-50 font-mono text-xs sm:text-sm font-black text-navy-900">x &lt; y</button>
+          <button type="button" onclick="submitSprintChoice('x ≥ y')" class="p-3 rounded-xl border-2 border-slate-200 hover:border-navy-800 bg-slate-50 font-mono text-xs sm:text-sm font-black text-navy-900">x ≥ y</button>
+          <button type="button" onclick="submitSprintChoice('x ≤ y')" class="p-3 rounded-xl border-2 border-slate-200 hover:border-navy-800 bg-slate-50 font-mono text-xs sm:text-sm font-black text-navy-900">x ≤ y</button>
+          <button type="button" onclick="submitSprintChoice('CND')" class="col-span-2 sm:col-span-1 p-3 rounded-xl border-2 border-amber-300 hover:border-amber-500 bg-amber-50 font-mono text-xs sm:text-sm font-black text-amber-800">CND (x = y)</button>
+        </div>
+
+        <!-- Step-by-Step Mental Shortcut Explanation Box -->
+        <div id="sprintFeedbackBox" class="hidden p-4 rounded-2xl border space-y-1.5 text-xs">
+          <div id="sprintFeedbackTitle" class="font-extrabold text-sm"></div>
+          <div id="sprintFeedbackBody" class="font-mono leading-relaxed"></div>
+          <div class="pt-1">
+            <button type="button" onclick="loadNextSprintQuestion()" class="px-4 py-2 rounded-xl bg-navy-900 text-amber-400 font-extrabold text-xs hover:bg-navy-800 transition">
+              Next Question (Enter) →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: VISUAL CHEAT-SHEET & SHORTCUT CARDS                            -->
+    <!-- ===================================================================== -->
+    <section id="view-sheets" class="hidden space-y-5 anim-in">
+      <!-- Header & Active Recall Blur Toggle -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-mono font-extrabold uppercase text-amber-600">High-Yield Bank Prelims Reference</span>
+          <h2 class="text-base sm:text-lg font-black text-navy-900">Visual Shortcut Cheat-Sheets</h2>
+          <p class="text-xs text-slate-500">Turn on Active Recall to blur values and test your memory before exams.</p>
+        </div>
+        <button type="button" id="blurRecallBtn" onclick="toggleCheatBlur()"
+          class="px-4 py-2.5 rounded-xl bg-navy-900 text-amber-400 font-extrabold text-xs shadow-sm hover:bg-navy-800 transition shrink-0">
+          👁️ Blur Answers for Active Recall: OFF
+        </button>
+      </div>
+
+      <!-- Card 1: Quadratic Equation Sign Table + 1-Second CND Rule -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <h3 class="text-sm sm:text-base font-black text-navy-900">1. Quadratic Equation Sign Table &amp; 1-Second CND Rule</h3>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 font-mono text-[11px] font-bold">Saves 2+ Mins in Quant</span>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-xs font-mono">
+            <thead>
+              <tr class="bg-navy-900 text-white">
+                <th class="p-3">Equation Signs (ax² + bx + c = 0)</th>
+                <th class="p-3">Larger Root Sign</th>
+                <th class="p-3">Smaller Root Sign</th>
+                <th class="p-3 font-sans">Instant Exam Example</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="p-3 font-extrabold text-navy-800">( + , + )</td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-rose-600 cursor-pointer px-1 rounded">Negative (−)</span></td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-rose-600 cursor-pointer px-1 rounded">Negative (−)</span></td>
+                <td class="p-3 font-sans text-slate-600">x² + 9x + 20 = 0 &rarr; Roots: (−5, −4)</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-extrabold text-navy-800">( − , + )</td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-emerald-600 cursor-pointer px-1 rounded">Positive (+)</span></td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-emerald-600 cursor-pointer px-1 rounded">Positive (+)</span></td>
+                <td class="p-3 font-sans text-slate-600">x² − 11x + 28 = 0 &rarr; Roots: (+7, +4)</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-extrabold text-navy-800">( + , − )</td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-rose-600 cursor-pointer px-1 rounded">Negative (−)</span></td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-emerald-600 cursor-pointer px-1 rounded">Positive (+)</span></td>
+                <td class="p-3 font-sans text-slate-600">x² + 3x − 28 = 0 &rarr; Roots: (−7, +4)</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-extrabold text-navy-800">( − , − )</td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-emerald-600 cursor-pointer px-1 rounded">Positive (+)</span></td>
+                <td class="p-3"><span onclick="revealBlur(this)" class="blur-target font-bold text-rose-600 cursor-pointer px-1 rounded">Negative (−)</span></td>
+                <td class="p-3 font-sans text-slate-600">x² − 3x − 28 = 0 &rarr; Roots: (+7, −4)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-300 text-xs text-navy-900">
+          <strong class="text-amber-800">🔥 1-Second CND Rule:</strong> Whenever BOTH equations have a <b>negative (−) constant term c</b> — i.e., <code>(+, −)</code> and <code>(−, −)</code> — each equation produces one <code>(+)</code> and one <code>(−)</code> root. Do NOT factorize: mark <b>CND (Option E)</b> in 1 second!
+        </div>
+      </div>
+
+      <!-- Card 2: Fraction-to-Percentage Speed Chart -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <h3 class="text-sm sm:text-base font-black text-navy-900">2. Fraction-to-Percentage Speed Chart (1/2 to 1/25 + Key Multiples)</h3>
+          <span class="px-2.5 py-0.5 rounded-full bg-navy-100 text-navy-800 font-mono text-[11px] font-bold">Core DI &amp; Simplification</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-2.5 font-mono text-xs" id="fractionCheatGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Card 3: Multiplication by 5/25/125 & Base-100 Tricks -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3 text-xs">
+          <h3 class="text-sm font-black text-navy-900 border-b border-slate-100 pb-2.5">3. Multiplication &amp; Division by 5, 25, 125</h3>
+          <ul class="space-y-2.5 text-slate-700 leading-relaxed">
+            <li class="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+              <strong class="text-navy-900">Multiply by 5 (= 1
